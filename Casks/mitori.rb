@@ -1,6 +1,6 @@
 cask "mitori" do
-  version "0.3.2"
-  sha256 "19c44b1265de804ea6ce9dff47f9aa873b28f344ff852afbf725450e899298a1"
+  version "0.4.0"
+  sha256 "5bc8a5b474864dd6cba85d417cefce6ddee58c5bd5e412c745eac3cb20acf861"
 
   url "https://github.com/Zach677/mitori/releases/download/v#{version}/Mitori-#{version}.dmg"
   name "Mitori"
